@@ -1,0 +1,117 @@
+/* Import clean Google font */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap');
+
+:root {
+  --bg-color: #faf8f6;
+  --card-color: #fff;
+  --text-color: #333;
+  --accent-color: #8b5e3c;
+  --secondary-color: #f3e5d8;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.6;
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.recipe-image img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 1.5rem;
+  display: block;
+  object-fit: cover;
+}
+
+.container {
+  max-width: 700px;
+  background: var(--card-color);
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+h1 {
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+  color: var(--accent-color);
+}
+
+h2 {
+  font-size: 1.4rem;
+  margin: 1.5rem 0 1rem;
+  color: var(--accent-color);
+}
+
+.intro {
+  margin-bottom: 1.5rem;
+  color: #555;
+}
+
+ul, ol {
+  margin-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+li {
+  margin-bottom: 0.5rem;
+}
+
+.prep-time {
+  background: var(--secondary-color);
+  padding: 1rem;
+  border-radius: 10px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+table td {
+  padding: 0.8rem;
+  border-bottom: 1px solid #ddd;
+}
+
+table td:first-child {
+  font-weight: 600;
+}
+
+footer {
+  margin-top: 2rem;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+footer a {
+  color: var(--accent-color);
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+  body {
+    padding: 1rem;
+  }
+  .container {
+    padding: 1.5rem;
+  }
+  h1 {
+    font-size: 1.8rem;
+  }
+}
